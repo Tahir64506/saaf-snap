@@ -15,18 +15,18 @@ reports so the most urgent spot can be cleaned first.
 ### 1. Report a garbage spot
 Priority score, hazard, action needed and a complaint in English and Urdu.
 
-![Report with a high priority score](1-report.png)
+![Report with a high priority score and summary cards](1-report.png)
 
 ### 2. Cleanup priority dashboard
-Reports are ranked with the most urgent first.
+Reports are ranked with the most urgent first, with live counts of total reports,
+high priority spots and areas.
 
 ![Reports ranked by urgency](2-priority.png)
-![Summary and time of each report](3-priority-details.png)
 
 ### 3. Photos without garbage are rejected
 No report or complaint is created.
 
-![No garbage found message](4-no-garbage.png)
+![No garbage found message](3-no-garbage.png)
 
 *The photos shown are sample test images, not live citizen reports.*
 
